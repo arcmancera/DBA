@@ -1,0 +1,6 @@
+{
+  "name": "Cross-Cultural Management Case Briefing",
+  "description": "Interactive executive summary and slide presentation covering Coca-Cola in Africa and Alibaba's global expansion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
